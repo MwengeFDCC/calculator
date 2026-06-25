@@ -1,0 +1,48 @@
+body {
+    background: #f5f5f5;
+    font-family: Arial;
+}
+
+.container {
+    width: 350px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+}
+
+h1 {
+    text-align: center;
+    
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    box-sizing: border-box;
+}
+
+button {
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: 40%;
+    border-radius: 15px;
+    /* Remove justify-items, it does nothing here */
+    display: block; /* Make it a block element */
+    margin: 0 auto; /* Center horizontally */
+}
+
+button:hover {
+    background: darkblue;
+}
+
+#result {
+    text-align: center;
+    color: green;
+}
